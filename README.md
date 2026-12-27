@@ -85,3 +85,15 @@ cp .env.example .env
 ```
 
 Then open `.env` and set your own values. Git ignores this file, so never put real keys or passwords in `.env.example`.
+
+## Run the server
+
+From the project root, with `store-app` active:
+
+```bash
+uvicorn main:app --reload --port 5000
+```
+
+Open http://localhost:5000/docs to see the endpoints and try them. Press `Ctrl+C` to stop the server.
+
+`--reload` restarts the server when the code changes. Use it only during development.
