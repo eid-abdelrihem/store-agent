@@ -72,13 +72,16 @@ The path should contain `envs/store-app`.
 
 ### 5. Install the required packages
 
-From the project root, with `store-app` active:
+The app lives in `src/`. From the project root, with `store-app` active:
 
 ```bash
+cd src
 python -m pip install -r requirements.txt
 ```
 
 ### 6. Set up the environment variables
+
+From `src/`:
 
 ```bash
 cp .env.example .env
@@ -88,7 +91,7 @@ Then open `.env` and set your own values. Git ignores this file, so never put re
 
 ## Run the server
 
-From the project root, with `store-app` active:
+From `src/`, with `store-app` active:
 
 ```bash
 uvicorn main:app --reload --port 5000
