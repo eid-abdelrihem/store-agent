@@ -159,3 +159,10 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 qdrant_db/
+
+
+# Project
+PLAN.md
+try_*.py
+src/assets/files/
+src/assets/database/
