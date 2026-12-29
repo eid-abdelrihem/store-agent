@@ -1,0 +1,17 @@
+name: store-agent
+
+services:
+  mongodb:
+    image: mongo:8.3.18-noble
+    container_name: store-agent-mongo
+    ports:
+      - "127.0.0.1:27008:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
+    volumes:
+      - mongodata:/data/db
+    restart: always
+
+volumes:
+  mongodata:
